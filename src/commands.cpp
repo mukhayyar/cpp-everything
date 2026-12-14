@@ -3,9 +3,12 @@
 #include "codegen.hpp"
 
 #include <algorithm>
+#include <cstdlib>
+#include <iterator>
 #include <map>
 #include <random>
 #include <set>
+#include <tuple>
 
 namespace ce {
 

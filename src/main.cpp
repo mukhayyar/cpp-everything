@@ -1,8 +1,13 @@
 // cpp-everything - check a C++ port against the program it replaces.
 #include "commands.hpp"
 
+#include <algorithm>
 #include <cstdlib>
 #include <cstring>
+#include <optional>
+#include <string>
+#include <string_view>
+#include <vector>
 
 namespace {
 
