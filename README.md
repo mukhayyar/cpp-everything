@@ -208,8 +208,9 @@ This is a first version. It does the single-unit loop for pure functions.
 - **`gate` does not detect** a port that answers from a table of recorded cases or
   shells out to the original. The held-out inputs make the first hard; nothing stops
   the second.
-- Tested on macOS (Apple clang 21, arm64) only. The Linux paths are written and have
-  not been run.
+- Tested on macOS (Apple clang, arm64) and Linux (GCC, x86-64) by CI on every push:
+  the unit tests, the selftest and the signal example's gate. All timings in this
+  repository are from one macOS laptop.
 
 ## License
 
