@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "lang": "python",
+  "unit": "check",
+  "original": "../../check.py",
+  "repo": "../..",
+  "messages": false,
+  "ulps": 0,
+  "functions": [
+    {"name": "has_at", "params": [{"name": "text", "type": "str"}], "ret": "bool", "sig": "def has_at(text: str) -> bool"}
+  ],
+  "skipped": [],
+  "recording": {"cases": 2, "fingerprint": "624b807cb3a68062", "original": "d3324204837699cc"}
+}

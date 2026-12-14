@@ -1,0 +1,2 @@
+{"fn":"has_at","args":["a@b"],"ok":true,"src":"inputs:1"}
+{"fn":"has_at","args":["plain"],"ok":false,"src":"inputs:2"}

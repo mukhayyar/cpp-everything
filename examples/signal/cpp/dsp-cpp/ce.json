@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "lang": "python",
+  "unit": "dsp",
+  "original": "../../dsp.py",
+  "repo": "../..",
+  "messages": false,
+  "ulps": 0,
+  "functions": [
+    {"name": "moving_average", "params": [{"name": "xs", "type": "list[float]"}, {"name": "window", "type": "int"}], "ret": "list[float]", "sig": "def moving_average(xs: list[float], window: int) -> list[float]"},
+    {"name": "rms", "params": [{"name": "xs", "type": "list[float]"}], "ret": "float", "sig": "def rms(xs: list[float]) -> float"},
+    {"name": "peak_index", "params": [{"name": "xs", "type": "list[float]"}], "ret": "int", "sig": "def peak_index(xs: list[float]) -> int"},
+    {"name": "crossings", "params": [{"name": "xs", "type": "list[float]"}, {"name": "threshold", "type": "float"}], "ret": "list[int]", "sig": "def crossings(xs: list[float], threshold: float) -> list[int]"},
+    {"name": "checksum", "params": [{"name": "text", "type": "str"}], "ret": "str", "sig": "def checksum(text: str) -> str"}
+  ],
+  "skipped": [],
+  "recording": {"cases": 760, "fingerprint": "dfe18c279fc6aa7d", "original": "da3c40b1e3c16e41"}
+}

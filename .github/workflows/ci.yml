@@ -1,0 +1,28 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: cmake -S . -B build && cmake --build build -j 4
+      - name: Doctor
+        run: ./build/cpp-everything doctor
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+      - name: Gate the signal example
+        run: |
+          rm -f examples/signal/cpp/dsp-cpp/CMakeLists.txt
+          ./build/cpp-everything bridge examples/signal examples/signal/dsp.py
+          ./build/cpp-everything record examples/signal/cpp/dsp-cpp
+          ./build/cpp-everything gate examples/signal/cpp/dsp-cpp

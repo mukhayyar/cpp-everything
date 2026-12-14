@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "lang": "ts",
+  "unit": "check",
+  "original": "../../check.ts",
+  "repo": "../..",
+  "messages": false,
+  "ulps": 0,
+  "functions": [
+    {"name": "hasAt", "params": [{"name": "text", "type": "str"}], "ret": "bool", "sig": "export function hasAt(text: string): boolean"},
+    {"name": "mean", "params": [{"name": "values", "type": "list[float]"}], "ret": "float", "sig": "export function mean(values: number[]): number"}
+  ],
+  "skipped": [],
+  "recording": {"cases": 217, "fingerprint": "44294c85e1c76809", "original": "1fdb9beee462d73d"}
+}
